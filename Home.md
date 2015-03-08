@@ -1,16 +1,26 @@
 Welcome to the LessCode wiki!
 
-使用说明
+Usage
 -------
-####配置
+####Config
+* Required
 ```java
 $.getInstance()
  .context(getApplicationContext())
- .log(BuildConfig.DEBUG, "LESSCODE")
  .build();
 ```
 
-####Less列表
+* Optional
+```java
+$.getInstance()
+ .context(getApplicationContext())
+ .log(BuildConfig.DEBUG, "LESSCODE") // LogLess - debug, tag
+ .update(null, 5) // UpdateLess - null means the default value, 5 is the notification frequent, default is 5
+ .http(5000, 5000) // HttpLess - default connect and read timeout
+ .build();
+```
+
+####Less List
 
 * $
 * ActivityLess
@@ -31,7 +41,7 @@ $.getInstance()
 * UpdateLess
 * ViewLess
 
-####对比
+####Android VS LessCode
 
 * ViewLess
 ```java
